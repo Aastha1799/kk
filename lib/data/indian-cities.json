@@ -1,0 +1,754 @@
+{
+  "cities": [
+    {
+      "id": "mumbai-maharashtra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "tier": "tier-1",
+      "population": 12442373,
+      "isCapital": false,
+      "aliases": ["Bombay"],
+      "coordinates": {
+        "lat": 19.0760,
+        "lng": 72.8777
+      }
+    },
+    {
+      "id": "delhi-delhi",
+      "city": "Delhi",
+      "state": "Delhi",
+      "tier": "tier-1",
+      "population": 11034555,
+      "isCapital": true,
+      "aliases": ["New Delhi"],
+      "coordinates": {
+        "lat": 28.6139,
+        "lng": 77.2090
+      }
+    },
+    {
+      "id": "bangalore-karnataka",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "tier": "tier-1",
+      "population": 8443675,
+      "isCapital": true,
+      "aliases": ["Bengaluru"],
+      "coordinates": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      }
+    },
+    {
+      "id": "hyderabad-telangana",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "tier": "tier-1",
+      "population": 6809970,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 17.3850,
+        "lng": 78.4867
+      }
+    },
+    {
+      "id": "ahmedabad-gujarat",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "tier": "tier-1",
+      "population": 5570585,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 23.0225,
+        "lng": 72.5714
+      }
+    },
+    {
+      "id": "chennai-tamil-nadu",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "tier": "tier-1",
+      "population": 4681087,
+      "isCapital": true,
+      "aliases": ["Madras"],
+      "coordinates": {
+        "lat": 13.0827,
+        "lng": 80.2707
+      }
+    },
+    {
+      "id": "kolkata-west-bengal",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "tier": "tier-1",
+      "population": 4496694,
+      "isCapital": true,
+      "aliases": ["Calcutta"],
+      "coordinates": {
+        "lat": 22.5726,
+        "lng": 88.3639
+      }
+    },
+    {
+      "id": "surat-gujarat",
+      "city": "Surat",
+      "state": "Gujarat",
+      "tier": "tier-1",
+      "population": 4467797,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 21.1702,
+        "lng": 72.8311
+      }
+    },
+    {
+      "id": "pune-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "tier": "tier-1",
+      "population": 3124458,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 18.5204,
+        "lng": 73.8567
+      }
+    },
+    {
+      "id": "jaipur-rajasthan",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "tier": "tier-2",
+      "population": 3073350,
+      "isCapital": true,
+      "aliases": ["Pink City"],
+      "coordinates": {
+        "lat": 26.9124,
+        "lng": 75.7873
+      }
+    },
+    {
+      "id": "lucknow-uttar-pradesh",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "tier": "tier-2",
+      "population": 2817105,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 26.8467,
+        "lng": 80.9462
+      }
+    },
+    {
+      "id": "kanpur-uttar-pradesh",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "tier": "tier-2",
+      "population": 2767031,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 26.4499,
+        "lng": 80.3319
+      }
+    },
+    {
+      "id": "nagpur-maharashtra",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "tier": "tier-2",
+      "population": 2405421,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 21.1458,
+        "lng": 79.0882
+      }
+    },
+    {
+      "id": "indore-madhya-pradesh",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "tier": "tier-2",
+      "population": 1994397,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 22.7196,
+        "lng": 75.8577
+      }
+    },
+    {
+      "id": "thane-maharashtra",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "tier": "tier-2",
+      "population": 1818872,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 19.2183,
+        "lng": 72.9781
+      }
+    },
+    {
+      "id": "bhopal-madhya-pradesh",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "tier": "tier-2",
+      "population": 1798218,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 23.2599,
+        "lng": 77.4126
+      }
+    },
+    {
+      "id": "visakhapatnam-andhra-pradesh",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "tier": "tier-2",
+      "population": 1730320,
+      "isCapital": false,
+      "aliases": ["Vizag"],
+      "coordinates": {
+        "lat": 17.6868,
+        "lng": 83.2185
+      }
+    },
+    {
+      "id": "pimpri-chinchwad-maharashtra",
+      "city": "Pimpri-Chinchwad",
+      "state": "Maharashtra",
+      "tier": "tier-2",
+      "population": 1729359,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 18.6298,
+        "lng": 73.7997
+      }
+    },
+    {
+      "id": "patna-bihar",
+      "city": "Patna",
+      "state": "Bihar",
+      "tier": "tier-2",
+      "population": 1684222,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 25.5941,
+        "lng": 85.1376
+      }
+    },
+    {
+      "id": "vadodara-gujarat",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "tier": "tier-2",
+      "population": 1666703,
+      "isCapital": false,
+      "aliases": ["Baroda"],
+      "coordinates": {
+        "lat": 22.3072,
+        "lng": 73.1812
+      }
+    },
+    {
+      "id": "ghaziabad-uttar-pradesh",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "tier": "tier-2",
+      "population": 1636068,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 28.6692,
+        "lng": 77.4538
+      }
+    },
+    {
+      "id": "ludhiana-punjab",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "tier": "tier-2",
+      "population": 1618879,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 30.9010,
+        "lng": 75.8573
+      }
+    },
+    {
+      "id": "agra-uttar-pradesh",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "tier": "tier-2",
+      "population": 1585704,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 27.1767,
+        "lng": 78.0081
+      }
+    },
+    {
+      "id": "nashik-maharashtra",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "tier": "tier-2",
+      "population": 1486973,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 19.9975,
+        "lng": 73.7898
+      }
+    },
+    {
+      "id": "faridabad-haryana",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "tier": "tier-2",
+      "population": 1414050,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 28.4089,
+        "lng": 77.3178
+      }
+    },
+    {
+      "id": "meerut-uttar-pradesh",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "tier": "tier-2",
+      "population": 1305429,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 28.9845,
+        "lng": 77.7064
+      }
+    },
+    {
+      "id": "rajkot-gujarat",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "tier": "tier-2",
+      "population": 1286995,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 22.3039,
+        "lng": 70.8022
+      }
+    },
+    {
+      "id": "kalyan-dombivli-maharashtra",
+      "city": "Kalyan-Dombivli",
+      "state": "Maharashtra",
+      "tier": "tier-2",
+      "population": 1246381,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 19.2403,
+        "lng": 73.1305
+      }
+    },
+    {
+      "id": "vasai-virar-maharashtra",
+      "city": "Vasai-Virar",
+      "state": "Maharashtra",
+      "tier": "tier-2",
+      "population": 1221233,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 19.4912,
+        "lng": 72.8054
+      }
+    },
+    {
+      "id": "varanasi-uttar-pradesh",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "tier": "tier-2",
+      "population": 1201815,
+      "isCapital": false,
+      "aliases": ["Benares", "Kashi"],
+      "coordinates": {
+        "lat": 25.3176,
+        "lng": 82.9739
+      }
+    },
+    {
+      "id": "srinagar-jammu-and-kashmir",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "tier": "tier-3",
+      "population": 1180570,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 34.0837,
+        "lng": 74.7973
+      }
+    },
+    {
+      "id": "aurangabad-maharashtra",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "tier": "tier-3",
+      "population": 1175116,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 19.8762,
+        "lng": 75.3433
+      }
+    },
+    {
+      "id": "dhanbad-jharkhand",
+      "city": "Dhanbad",
+      "state": "Jharkhand",
+      "tier": "tier-3",
+      "population": 1161561,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 23.7957,
+        "lng": 86.4304
+      }
+    },
+    {
+      "id": "amritsar-punjab",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "tier": "tier-3",
+      "population": 1132761,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 31.6340,
+        "lng": 74.8723
+      }
+    },
+    {
+      "id": "navi-mumbai-maharashtra",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "tier": "tier-3",
+      "population": 1119477,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 19.0330,
+        "lng": 73.0297
+      }
+    },
+    {
+      "id": "allahabad-uttar-pradesh",
+      "city": "Allahabad",
+      "state": "Uttar Pradesh",
+      "tier": "tier-3",
+      "population": 1117094,
+      "isCapital": false,
+      "aliases": ["Prayagraj"],
+      "coordinates": {
+        "lat": 25.4358,
+        "lng": 81.8463
+      }
+    },
+    {
+      "id": "ranchi-jharkhand",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "tier": "tier-3",
+      "population": 1073440,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 23.3441,
+        "lng": 85.3096
+      }
+    },
+    {
+      "id": "howrah-west-bengal",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "tier": "tier-3",
+      "population": 1072161,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 22.5958,
+        "lng": 88.2636
+      }
+    },
+    {
+      "id": "coimbatore-tamil-nadu",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "tier": "tier-3",
+      "population": 1061447,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 11.0168,
+        "lng": 76.9558
+      }
+    },
+    {
+      "id": "jabalpur-madhya-pradesh",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "tier": "tier-3",
+      "population": 1055525,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 23.1815,
+        "lng": 79.9864
+      }
+    },
+    {
+      "id": "gwalior-madhya-pradesh",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "tier": "tier-3",
+      "population": 1054420,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 26.2183,
+        "lng": 78.1828
+      }
+    },
+    {
+      "id": "vijayawada-andhra-pradesh",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "tier": "tier-3",
+      "population": 1048240,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 16.5062,
+        "lng": 80.6480
+      }
+    },
+    {
+      "id": "jodhpur-rajasthan",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "tier": "tier-3",
+      "population": 1033756,
+      "isCapital": false,
+      "aliases": ["Blue City"],
+      "coordinates": {
+        "lat": 26.2389,
+        "lng": 73.0243
+      }
+    },
+    {
+      "id": "madurai-tamil-nadu",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "tier": "tier-3",
+      "population": 1016885,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 9.9252,
+        "lng": 78.1198
+      }
+    },
+    {
+      "id": "raipur-chhattisgarh",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "tier": "tier-3",
+      "population": 1010087,
+      "isCapital": true,
+      "aliases": [],
+      "coordinates": {
+        "lat": 21.2514,
+        "lng": 81.6296
+      }
+    },
+    {
+      "id": "kota-rajasthan",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "tier": "tier-3",
+      "population": 1001694,
+      "isCapital": false,
+      "aliases": [],
+      "coordinates": {
+        "lat": 25.2138,
+        "lng": 75.8648
+      }
+    }
+  ],
+  "states": [
+    {
+      "name": "Andhra Pradesh",
+      "code": "AP",
+      "capital": "Amaravati"
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "code": "AR",
+      "capital": "Itanagar"
+    },
+    {
+      "name": "Assam",
+      "code": "AS",
+      "capital": "Dispur"
+    },
+    {
+      "name": "Bihar",
+      "code": "BR",
+      "capital": "Patna"
+    },
+    {
+      "name": "Chhattisgarh",
+      "code": "CG",
+      "capital": "Raipur"
+    },
+    {
+      "name": "Goa",
+      "code": "GA",
+      "capital": "Panaji"
+    },
+    {
+      "name": "Gujarat",
+      "code": "GJ",
+      "capital": "Gandhinagar"
+    },
+    {
+      "name": "Haryana",
+      "code": "HR",
+      "capital": "Chandigarh"
+    },
+    {
+      "name": "Himachal Pradesh",
+      "code": "HP",
+      "capital": "Shimla"
+    },
+    {
+      "name": "Jharkhand",
+      "code": "JH",
+      "capital": "Ranchi"
+    },
+    {
+      "name": "Karnataka",
+      "code": "KA",
+      "capital": "Bangalore"
+    },
+    {
+      "name": "Kerala",
+      "code": "KL",
+      "capital": "Thiruvananthapuram"
+    },
+    {
+      "name": "Madhya Pradesh",
+      "code": "MP",
+      "capital": "Bhopal"
+    },
+    {
+      "name": "Maharashtra",
+      "code": "MH",
+      "capital": "Mumbai"
+    },
+    {
+      "name": "Manipur",
+      "code": "MN",
+      "capital": "Imphal"
+    },
+    {
+      "name": "Meghalaya",
+      "code": "ML",
+      "capital": "Shillong"
+    },
+    {
+      "name": "Mizoram",
+      "code": "MZ",
+      "capital": "Aizawl"
+    },
+    {
+      "name": "Nagaland",
+      "code": "NL",
+      "capital": "Kohima"
+    },
+    {
+      "name": "Odisha",
+      "code": "OR",
+      "capital": "Bhubaneswar"
+    },
+    {
+      "name": "Punjab",
+      "code": "PB",
+      "capital": "Chandigarh"
+    },
+    {
+      "name": "Rajasthan",
+      "code": "RJ",
+      "capital": "Jaipur"
+    },
+    {
+      "name": "Sikkim",
+      "code": "SK",
+      "capital": "Gangtok"
+    },
+    {
+      "name": "Tamil Nadu",
+      "code": "TN",
+      "capital": "Chennai"
+    },
+    {
+      "name": "Telangana",
+      "code": "TS",
+      "capital": "Hyderabad"
+    },
+    {
+      "name": "Tripura",
+      "code": "TR",
+      "capital": "Agartala"
+    },
+    {
+      "name": "Uttar Pradesh",
+      "code": "UP",
+      "capital": "Lucknow"
+    },
+    {
+      "name": "Uttarakhand",
+      "code": "UK",
+      "capital": "Dehradun"
+    },
+    {
+      "name": "West Bengal",
+      "code": "WB",
+      "capital": "Kolkata"
+    },
+    {
+      "name": "Delhi",
+      "code": "DL",
+      "capital": "New Delhi"
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "code": "JK",
+      "capital": "Srinagar"
+    }
+  ]
+}
